@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+outputs/chroma_db/
+.ipynb_checkpoints/
+.DS_Store
+dataset

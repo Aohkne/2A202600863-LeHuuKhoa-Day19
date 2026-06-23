@@ -1,0 +1,362 @@
+[
+  {
+    "stage": "graphrag_entity_extraction",
+    "completion_tokens": 75,
+    "prompt_tokens": 199,
+    "total_tokens": 274,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 0.9199192523956299
+  },
+  {
+    "stage": "graphrag_query_answer",
+    "completion_tokens": 326,
+    "prompt_tokens": 503,
+    "total_tokens": 829,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 3.68435001373291
+  },
+  {
+    "stage": "graphrag_entity_extraction",
+    "completion_tokens": 121,
+    "prompt_tokens": 205,
+    "total_tokens": 326,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 1.433938980102539
+  },
+  {
+    "stage": "graphrag_query_answer",
+    "completion_tokens": 91,
+    "prompt_tokens": 282,
+    "total_tokens": 373,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 2.56455397605896
+  },
+  {
+    "stage": "graphrag_entity_extraction",
+    "completion_tokens": 104,
+    "prompt_tokens": 198,
+    "total_tokens": 302,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 1.8435389995574951
+  },
+  {
+    "stage": "graphrag_query_answer",
+    "completion_tokens": 119,
+    "prompt_tokens": 247,
+    "total_tokens": 366,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 4.0475239753723145
+  },
+  {
+    "stage": "graphrag_entity_extraction",
+    "completion_tokens": 90,
+    "prompt_tokens": 196,
+    "total_tokens": 286,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 1.1355979442596436
+  },
+  {
+    "stage": "graphrag_query_answer",
+    "completion_tokens": 118,
+    "prompt_tokens": 1401,
+    "total_tokens": 1519,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 3.377218008041382
+  },
+  {
+    "stage": "graphrag_entity_extraction",
+    "completion_tokens": 119,
+    "prompt_tokens": 202,
+    "total_tokens": 321,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 1.8949170112609863
+  },
+  {
+    "stage": "graphrag_query_answer",
+    "completion_tokens": 63,
+    "prompt_tokens": 279,
+    "total_tokens": 342,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 2.9639830589294434
+  },
+  {
+    "stage": "graphrag_entity_extraction",
+    "completion_tokens": 60,
+    "prompt_tokens": 198,
+    "total_tokens": 258,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 1.2186291217803955
+  },
+  {
+    "stage": "graphrag_query_answer",
+    "completion_tokens": 189,
+    "prompt_tokens": 1164,
+    "total_tokens": 1353,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 3.0190541744232178
+  },
+  {
+    "stage": "graphrag_entity_extraction",
+    "completion_tokens": 56,
+    "prompt_tokens": 197,
+    "total_tokens": 253,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 1.8994629383087158
+  },
+  {
+    "stage": "graphrag_query_answer",
+    "completion_tokens": 113,
+    "prompt_tokens": 1414,
+    "total_tokens": 1527,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 3.1111338138580322
+  },
+  {
+    "stage": "graphrag_entity_extraction",
+    "completion_tokens": 86,
+    "prompt_tokens": 201,
+    "total_tokens": 287,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 1.546339988708496
+  },
+  {
+    "stage": "graphrag_query_answer",
+    "completion_tokens": 110,
+    "prompt_tokens": 165,
+    "total_tokens": 275,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 2.810476064682007
+  },
+  {
+    "stage": "graphrag_entity_extraction",
+    "completion_tokens": 161,
+    "prompt_tokens": 205,
+    "total_tokens": 366,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 2.0172653198242188
+  },
+  {
+    "stage": "graphrag_query_answer",
+    "completion_tokens": 361,
+    "prompt_tokens": 1249,
+    "total_tokens": 1610,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 5.4075939655303955
+  },
+  {
+    "stage": "graphrag_entity_extraction",
+    "completion_tokens": 72,
+    "prompt_tokens": 197,
+    "total_tokens": 269,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 1.281708002090454
+  },
+  {
+    "stage": "graphrag_query_answer",
+    "completion_tokens": 325,
+    "prompt_tokens": 335,
+    "total_tokens": 660,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 3.785860061645508
+  },
+  {
+    "stage": "graphrag_entity_extraction",
+    "completion_tokens": 103,
+    "prompt_tokens": 200,
+    "total_tokens": 303,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 1.324326992034912
+  },
+  {
+    "stage": "graphrag_query_answer",
+    "completion_tokens": 96,
+    "prompt_tokens": 134,
+    "total_tokens": 230,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 2.2456917762756348
+  },
+  {
+    "stage": "graphrag_entity_extraction",
+    "completion_tokens": 143,
+    "prompt_tokens": 201,
+    "total_tokens": 344,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 1.566667079925537
+  },
+  {
+    "stage": "graphrag_query_answer",
+    "completion_tokens": 99,
+    "prompt_tokens": 135,
+    "total_tokens": 234,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 2.9163851737976074
+  },
+  {
+    "stage": "graphrag_entity_extraction",
+    "completion_tokens": 134,
+    "prompt_tokens": 208,
+    "total_tokens": 342,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 2.0788800716400146
+  },
+  {
+    "stage": "graphrag_query_answer",
+    "completion_tokens": 357,
+    "prompt_tokens": 1269,
+    "total_tokens": 1626,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 5.146896839141846
+  },
+  {
+    "stage": "graphrag_entity_extraction",
+    "completion_tokens": 94,
+    "prompt_tokens": 205,
+    "total_tokens": 299,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 1.5726337432861328
+  },
+  {
+    "stage": "graphrag_query_answer",
+    "completion_tokens": 102,
+    "prompt_tokens": 139,
+    "total_tokens": 241,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 3.596449613571167
+  },
+  {
+    "stage": "graphrag_entity_extraction",
+    "completion_tokens": 119,
+    "prompt_tokens": 200,
+    "total_tokens": 319,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 2.2307982444763184
+  },
+  {
+    "stage": "graphrag_query_answer",
+    "completion_tokens": 171,
+    "prompt_tokens": 504,
+    "total_tokens": 675,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 3.8831191062927246
+  },
+  {
+    "stage": "graphrag_entity_extraction",
+    "completion_tokens": 84,
+    "prompt_tokens": 202,
+    "total_tokens": 286,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 0.890671968460083
+  },
+  {
+    "stage": "graphrag_query_answer",
+    "completion_tokens": 71,
+    "prompt_tokens": 136,
+    "total_tokens": 207,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 1.6553831100463867
+  },
+  {
+    "stage": "graphrag_entity_extraction",
+    "completion_tokens": 96,
+    "prompt_tokens": 199,
+    "total_tokens": 295,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 1.3952901363372803
+  },
+  {
+    "stage": "graphrag_query_answer",
+    "completion_tokens": 113,
+    "prompt_tokens": 133,
+    "total_tokens": 246,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 3.4814372062683105
+  },
+  {
+    "stage": "graphrag_entity_extraction",
+    "completion_tokens": 143,
+    "prompt_tokens": 204,
+    "total_tokens": 347,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 2.13594388961792
+  },
+  {
+    "stage": "graphrag_query_answer",
+    "completion_tokens": 61,
+    "prompt_tokens": 138,
+    "total_tokens": 199,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 2.7747418880462646
+  },
+  {
+    "stage": "graphrag_entity_extraction",
+    "completion_tokens": 87,
+    "prompt_tokens": 202,
+    "total_tokens": 289,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 0.9852890968322754
+  },
+  {
+    "stage": "graphrag_query_answer",
+    "completion_tokens": 116,
+    "prompt_tokens": 136,
+    "total_tokens": 252,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 2.3680191040039062
+  },
+  {
+    "stage": "graphrag_entity_extraction",
+    "completion_tokens": 126,
+    "prompt_tokens": 205,
+    "total_tokens": 331,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 1.1558029651641846
+  },
+  {
+    "stage": "graphrag_query_answer",
+    "completion_tokens": 100,
+    "prompt_tokens": 139,
+    "total_tokens": 239,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": null,
+    "elapsed_sec": 2.6328539848327637
+  }
+]

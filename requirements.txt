@@ -1,0 +1,10 @@
+networkx
+matplotlib
+pandas
+python-dotenv
+openai
+chromadb
+jupyter
+nbformat
+nbconvert
+ipykernel

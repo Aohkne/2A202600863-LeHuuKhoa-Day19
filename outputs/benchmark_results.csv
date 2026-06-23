@@ -1,0 +1,101 @@
+id,type,question,flat_answer,flat_sources,flat_time_sec,graph_answer,graph_sources,graph_seed_entities,graph_num_triples,graph_time_sec
+1,1-hop,What is Nikola Corporation's reported financial performance and which business areas is it focusing on?,"Nikola said the first‑quarter of 2023 was “a very solid quarter,” noting that it continued to build sales momentum with Class 8 battery‑electric truck deliveries and received orders for **140 hydrogen‑fuel‑cell trucks** from customers【doc_20】.  
+
+The company also announced a strategic refocus on its core businesses, saying it will concentrate on:
+
+* The **North American market**  
+* **Hydrogen‑fuel‑cell trucks** and the **HYLA hydrogen‑refueling ecosystem**  
+* **Autonomous technologies**, vehicle‑control systems and software  
+
+(These focus areas were highlighted in the same release【doc_20】).  
+
+No detailed financial figures (e.g., revenue, profit, earnings) were provided in the excerpt, so the specific financial performance numbers are not available in the given context.",doc_20,3.98,"Nikola Corporation has disclosed that it received **$35 million in cash consideration** from its recent stake sale to Iveco Group【doc_20】 and that, as of June, the company was **valued at about US $34 billion**【doc_24】.  
+
+The company says it is concentrating its efforts on three main areas:  
+
+* **Geographic focus:** North America【doc_20】  
+* **Product focus:** hydrogen‑fuel‑cell trucks【doc_20】  
+* **Product focus:** the HYLA hydrogen‑refueling business【doc_20】
+
+These are the only financial and business‑focus details provided in the knowledge‑graph facts.",doc_19;doc_20;doc_24;doc_52,nikola,18,3.68
+2,1-hop,"According to ICCT, how many public chargers per million population do the top EV-adoption US metro areas have?",The ICCT analysis finds that the ten U.S. metropolitan areas with the highest EV‑adoption rates average **about 935 public chargers per million people**【doc_1】.,doc_1;doc_30;doc_35,2.3,I don't know. (The provided facts do not contain information about the number of public chargers per million population.),doc_1;doc_63,icct,6,2.56
+3,1-hop,What headwinds for EV sales does Goldman Sachs analyst Kota Yuzawa describe?,Goldman Sachs analyst Kota Yuzawa says the slowdown is being driven by three main headwinds.  The first – and one he highlights explicitly – is “rising concerns around EV capital costs due to lower prices being realized for used EVs.”【doc_40】,doc_34;doc_36;doc_40,4.34,I don’t know. 【doc_40】 only notes that Kota Yuzawa analyzes the EV market and works for Goldman Sachs; it does not mention any specific headwinds he describes.,doc_26;doc_33;doc_40;doc_69;doc_9,goldman sachs;kota yuzawa,6,4.05
+4,1-hop,Did Zeekr's IPO affect investor sentiment toward Chinese EV companies?,I don't know. 【doc_14】 does not provide information about how Zeekr’s IPO impacted investor sentiment toward Chinese electric‑vehicle companies.,doc_14;doc_66,2.09,I don't know. (No provided facts address the impact of Zeekr’s IPO on investor sentiment toward Chinese EV companies.),doc_1;doc_14;doc_22;doc_24;doc_25;doc_26;doc_28;doc_29;doc_30;doc_35;doc_38;doc_39;doc_4;doc_42;doc_53;doc_6;doc_63;doc_65;doc_67;doc_69;doc_7;doc_70;doc_9,zeekr,57,3.38
+5,1-hop,"What consumer incentive amounts do the top US metro areas for EV adoption offer, according to ICCT?","The ICCT analysis notes that the leading U.S. metropolitan areas provide sizable consumer incentives – typically **between $1,500 and more than $5,500** per vehicle 【doc_1】.",doc_1;doc_30;doc_35,2.16,I don't know.,doc_1;doc_63,icct,6,2.96
+6,1-hop,What does Citi Research's Itay Michaeli forecast for global EV volume growth?,"Citi Research, led by Itay Michaeli, projects that global battery‑electric‑vehicle (BEV) volume will increase by about **12 % this year**【doc_5†L1-L4】.",doc_32;doc_36;doc_5,1.98,Citi Research – where Itay Michaeli is an analyst – forecasts that global electric‑vehicle (EV) volume will grow by **12 %**. 【doc_32】,doc_1;doc_32;doc_33;doc_41;doc_5;doc_51;doc_53;doc_55;doc_56;doc_61;doc_64;doc_66;doc_67;doc_7;doc_70,citi research;itay michaeli,46,3.02
+7,1-hop,How is China positioned in the global EV battery industry according to ITIF?,"ITIF finds that Chinese firms are now among the most competitive and innovative players worldwide in the electric‑vehicle and battery sectors.  In its assessment, experts repeatedly noted that “China is the epicenter of EV innovation,” that “Chinese enterprises are very innovative, especially in EVs,” and that “China is doing really remarkable, innovative work in the vehicle‑electrification space.”【doc_66】【doc_43】",doc_43;doc_66,3.4,I don't know. (No provided knowledge‑graph fact mentions ITIF or China’s position in the global EV‑battery industry.),doc_1;doc_10;doc_17;doc_22;doc_24;doc_25;doc_26;doc_28;doc_30;doc_32;doc_33;doc_34;doc_35;doc_38;doc_39;doc_42;doc_48;doc_5;doc_53;doc_56;doc_6;doc_61;doc_63;doc_65;doc_67;doc_69;doc_7;doc_70;doc_9,china,60,3.11
+8,multi-hop,How do Goldman Sachs and Citigroup's outlooks on EV sales momentum compare to each other?,"Goldman Sachs says that global EV sales momentum is already “slowing” and that the firm’s bear case for EVs is becoming more likely, pointing to three head‑winds that are blunting penetration and suggesting demand will only “gradually grow” as the world pursues carbon‑neutrality【doc_40】.  
+
+In contrast, Citi Research (Citigroup) projects only a modest 12 % rise in BEV volume this year but expects the pace to pick up sharply after 2024, with annual penetration gains of 3‑4 percentage points and global EV adoption reaching about 33 % by 2030【doc_5】【doc_32】.  
+
+So, Goldman Sachs is emphasizing a near‑term slowdown and a cautious outlook, whereas Citigroup sees a short‑term modest increase followed by a strong acceleration in the longer term.",doc_32;doc_40;doc_5,2.87,I don’t know. 【doc_40】,doc_40,goldman sachs,2,2.81
+9,multi-hop,How does Tesla's position in the US EV market compare to Rivian and Lucid in terms of investor sentiment?,"The material shows two different pictures of investor sentiment for the two U.S. challengers:
+
+* **Tesla** – Even though Tesla still dominates U.S. EV sales (about 50 % market share), its valuation has been slipping.  One source notes that Tesla’s price‑to‑sales multiple fell from 10 to 6 after a recent earnings miss, suggesting a more cautious investor view of the stock【doc_26】.  
+
+* **Rivian** – Rivian is described as one of the fastest‑growing EV players, having more than 100 % year‑over‑year growth and delivering over 50,000 EVs in 2023.  The same analysis also says that “bearishness on EV sales in the short term may be excessive,” implying a relatively upbeat investor outlook for Rivian’s prospects【doc_30】【doc_26】.  
+
+* **Lucid** – The supplied passages contain no information about Lucid’s investor sentiment or how it is viewed relative to Tesla or Rivian.
+
+**Comparison:** Tesla enjoys a dominant market‑share position but is currently facing softer investor sentiment (lower P/S multiple), whereas Rivian is being viewed more positively by investors because of its rapid sales growth and the view that short‑term bearishness may be overstated. No comparable sentiment data for Lucid is provided in the given context.",doc_26;doc_30;doc_47;doc_64,7.17,"I don’t know. The provided facts include Tesla’s U.S. EV‑market share and some indicators of investor sentiment for Tesla (e.g., stock‑price change, price‑to‑sales ratio), but there are no facts about investor sentiment for Rivian or Lucid. Therefore, a comparison cannot be made from the given information. (Source: doc_2, doc_30, doc_35, doc_15)",doc_10;doc_15;doc_17;doc_19;doc_2;doc_24;doc_26;doc_28;doc_30;doc_35;doc_38;doc_41;doc_43;doc_56;doc_59;doc_61;doc_63;doc_64;doc_7,tesla;rivian,60,5.41
+10,multi-hop,What role does Ford play in the US EV market relative to General Motors?,"Ford is one of the leading EV sellers in the United States and actually holds a larger slice of the market than General Motors.  Recent data show Ford’s U.S. EV market share at roughly **8.2 %**, compared with GM’s **about 6.1 %** share【doc_64】.  This makes Ford the No. 2 EV brand in the U.S. (behind Tesla) and a bigger player than GM in terms of sales volume and market presence.  While both legacy automakers are expanding their electric line‑ups, Ford’s share and recent sales growth (over 43,000 EVs in the first half of 2024, a 71 % increase year‑over‑year) underscore its stronger position relative to GM in the current U.S. EV market【doc_61】.",doc_35;doc_61;doc_64,8.91,"Ford is emerging as a fast‑growing EV seller in the United States – its EV sales jumped 86.1 % year‑over‑year in the first quarter of 2024【doc_2】.  
+In contrast, General Motors is emphasizing long‑term volume and transition goals: it has set a target to produce 400,000 EVs (adjusted by mid‑2024) and to phase out internal‑combustion‑engine vehicles by 2035【doc_35】.  
+
+Thus, Ford’s role is that of a rapidly expanding EV market participant, while GM’s role is focused on meeting specific production quotas and a broader ICE‑phase‑out strategy.",doc_2;doc_35;doc_48;doc_63;doc_68,ford;general motors,10,3.79
+11,multi-hop,What is the relationship between state ZEV regulations and EV market share across different US states?,"State zero‑emission‑vehicle (ZEV) regulations are strongly linked to higher electric‑vehicle market shares.  In states that have ZEV rules, the combined share of new EV sales is about **5 %**, and those states typically offer at least **13 more EV models** than states without such regulations, which average only **1.3 %** EV sales.  Although the ZEV states represent less than one‑third of all light‑duty vehicle sales, they account for roughly **two‑thirds of all U.S. EV sales** in 2020【doc_1】.  This demonstrates that ZEV regulations are associated with substantially greater EV adoption compared with states lacking those policies.",doc_1;doc_25;doc_36;doc_64,4.62,I don't know.,,,0,2.25
+12,multi-hop,What concerns exist about China's role in US EV battery supply chains or competition with US automakers?,"The United States is increasingly worried that China could dominate the supply chain for electric‑vehicle batteries and that Chinese EV makers could out‑compete U.S. automakers.
+
+* **Supply‑chain security:**  U.S. officials are preparing new rules that would bar batteries – or batteries made with “materials” – that come from a “foreign entity of concern,” a label that is widely understood to refer to China.  The move is meant to prevent Chinese‑sourced components from entering U.S. EVs and could lead to export controls or other prohibitions on capital flowing into China 【doc_25】.  
+
+* **Government scrutiny of ties to China:**  A high‑profile investigation is under way into a US $200 million federal grant to Microvast, a U.S. battery maker, because of its connections with Chinese partners.  This reflects broader congressional probes of U.S. companies that work with Chinese suppliers or EV manufacturers 【doc_25】.  
+
+* **Competitive pressure:**  Policies in the United States (as well as Europe and India) are being crafted to block Chinese and other foreign EVs from gaining a foothold in domestic supply chains.  Chinese EV makers are already seen as a “major threat” to established automakers, putting pressure on U.S. firms that must compete with China’s low‑cost, high‑volume production of batteries and vehicles 【doc_40】.  
+
+* **Strategic tension:**  Analysts note that batteries are becoming “the next source of tension for China and the U.S.,” underscoring the geopolitical rivalry that surrounds the EV‑battery market 【doc_43】【doc_66】.  
+
+Together, these points show that U.S. policymakers and industry leaders are concerned about Chinese dominance in battery materials, the risk of technology transfer, and the competitive challenge Chinese EV manufacturers pose to U.S. automakers.",doc_25;doc_40;doc_43;doc_66,10.55,I don't know.,,,0,2.92
+13,multi-hop,"How does investor sentiment differ between traditional automakers (Ford, GM) and EV-focused companies (Tesla, Rivian, Nikola)?","Investor sentiment is more positive toward the pure‑play EV makers and more muted (or even bearish) toward the legacy automakers.  The analysis notes that “Pure EV companies such as Tesla, Li Auto, Xpeng and Rivian proved their ability to compete with legacy automotive companies in 2023,” while “Traditional ICE car companies like Ford and GM … failed to show any considerable improvements last year across the board.” This contrast suggests investors view the EV‑focused firms as having stronger growth prospects, whereas they are less enthusiastic about Ford and GM’s EV efforts. 【doc_26】",doc_24;doc_26,5.49,I don’t know. 【doc_2】【doc_35】【doc_68】【doc_30】,doc_10;doc_15;doc_17;doc_19;doc_2;doc_20;doc_24;doc_26;doc_28;doc_30;doc_35;doc_38;doc_43;doc_52;doc_56;doc_61;doc_63;doc_64;doc_68;doc_69;doc_7,ford;tesla;rivian;nikola,60,5.15
+14,multi-hop,"What headwinds for EV market growth are mentioned by multiple analysts or firms, and do they agree with each other?","The only head‑wind that is called out by more than one source is the **concern that demand for electric vehicles could be weaker than it appears**.  
+
+* The U.S. EV‑market monitor (doc 36) notes that “any talk of a lack of EV demand in the United States coincides with a push to weaken proposed new federal pollution standards,” suggesting that doubts about demand are being used to argue for weaker regulations.  
+* Goldman Sachs (doc 40) also points to a weakening of demand, saying that “rising concerns around EV capital costs due to lower prices being realized for used EVs” are blunting EV penetration.  
+
+Both analysts therefore see **demand‑related uncertainty** as a head‑wind for EV growth, even though they frame it differently (regulatory push vs. used‑car price effects).  
+
+Other issues mentioned are not shared across the documents. For example, Goldman Sachs lists three factors (only one is quoted) that blunt EV penetration, while the U.S. market monitor focuses on the regulatory narrative. Because the specific factors differ, the analysts do not fully agree on the same set of head‑winds.  
+
+**Sources**: doc 36; doc 40.",doc_28;doc_36;doc_40;doc_43;doc_66,6.29,I don’t know. 【No sources available】,,,0,3.6
+15,multi-hop,How does Nikola's hydrogen fuel cell strategy compare to other companies' battery-electric vehicle strategies?,I don’t know. 【doc_20】,doc_20,1.36,I don’t know. 【doc_20】【doc_24】,doc_19;doc_20;doc_24;doc_52,nikola,18,3.88
+16,multi-hop,What is the link between public/workplace charging availability and EV adoption rates in top US metro areas?,"The analysis shows that **greater availability of both public and workplace chargers goes hand‑in‑hand with higher electric‑vehicle adoption** in the nation’s largest metros.  
+
+* In the ten most‑populous metropolitan areas with the **highest EV uptake**, the average density was **≈935 public chargers per million people** and **≈430 workplace chargers per million people**, and these markets posted an **average electric‑vehicle share of about 10 %**【doc_1】.  
+* By contrast, many U.S. regions that have far fewer chargers (e.g., half of the population lives in areas with less than 10 % of the workplace‑charger benchmark) see much lower adoption rates【doc_1】.  
+
+Thus, the data indicate a clear link: **metros that provide more public and workplace charging infrastructure experience markedly higher EV adoption rates than areas with sparse charging options**.",doc_1;doc_30;doc_35;doc_70,4.11,I don’t know. 【No sources available】,,,0,1.66
+17,multi-hop,Which organizations or analysts have published research connecting EV regulations to market growth in US cities?,"The research linking electric‑vehicle regulations to market growth in U.S. cities has been published by the analysts who authored the “Evaluating electric vehicle market growth across U.S. cities” briefing – Anh Bui, Peter Slowik and Nic Lutsey – and by the analysts who produce the bi‑annual U.S. EV market monitor, Peter Slowik and senior researcher Aaron Isenstadt 【doc_1】. Both sets of analysts explicitly connect state, city and utility EV‑regulation actions to higher electric‑vehicle uptake.",doc_1;doc_36;doc_43;doc_66,3.47,I don’t know. 【source: none】,,,0,3.48
+18,multi-hop,How does sentiment toward the US EV market compare to sentiment toward the global EV market based on the available sources?,"The available sources show that both U.S. and global sentiment toward electric‑vehicle adoption are broadly positive, but the tone differs in nuance.
+
+* **U.S. market sentiment** – Even though the U.S. market is described as “challenging to forecast” and faces potential setbacks from political divides and a possible domestic slowdown, consumer sentiment is still described as “optimistic.” Surveys from McKinsey, J.D. Power and Consumer Reports indicate a growing readiness to adopt EVs, with 30 percent of drivers saying they would not consider gasoline vehicles in the future, despite lingering concerns about price and charging infrastructure [doc_30].
+
+* **Global market sentiment** – Globally, the narrative is similarly upbeat but focuses on overall growth and organic demand. The Kantar study notes that “EV adoption is expected to increase globally” and that the market is evolving based on consumer demand [doc_39]. Additional commentary from Deloitte highlights strong government support (e.g., Germany’s €2.8 billion charging‑infrastructure plan) that is helping to drive sales worldwide [doc_9].
+
+**Comparison** – Both regions enjoy a positive outlook, but the U.S. discussion emphasizes uncertainty and specific domestic challenges (political divides, potential slowdown), whereas the global discussion stresses a broader, steady rise in adoption supported by policy and consumer demand. In short, optimism is common to both, but U.S. sentiment is tempered by more pronounced market‑specific concerns.  
+
+*Citations: [doc_30], [doc_39], [doc_9]*",doc_30;doc_39;doc_9,5.39,I don’t know. 【No sources available】,,,0,2.77
+19,multi-hop,What companies are most frequently discussed across both financial-performance and investor-sentiment sources in this corpus?,"I don’t know. The provided passages do not mention any specific companies, so there is no information in the context to identify which companies are most frequently discussed across financial‑performance and investor‑sentiment sources. 【doc_59】【doc_49】【doc_51】",doc_49;doc_51;doc_59,2.26,I don’t know.,,,0,2.37
+20,multi-hop,Summarize how regional differences (US states/cities) affect EV sentiment and adoption according to the available reports.,"Regional differences play a big role in how U.S. consumers feel about and adopt electric vehicles.
+
+* **Charging‑station availability is the top concern in many northern markets.**  
+  * In the **Northeast**, 58 % of potential buyers say the presence of charging stations is the most important factor.  
+  * In the **Midwest**, 45 % cite the same issue.  
+  * Across the United States overall, 49 % of respondents list charging‑station availability as their primary worry. 【doc_39】
+
+* **Cost‑savings matter more in the South.**  
+  * In the **Southern** region, 53 % of prospective buyers say fuel‑and‑maintenance cost savings drive their interest in EVs, making it the leading factor there. 【doc_39】
+
+* **Broader market reports note uneven regional demand and infrastructure gaps.**  
+  * The U.S. EV market is described as “uneven,” with **regional demand imbalances** and **charging‑infrastructure challenges** cited as key adoption hurdles. 【doc_5】  
+  * A “perceived political divide” also influences sentiment in different parts of the country. 【doc_5】
+
+**Summary:**  
+In the U.S., sentiment and adoption of electric vehicles vary by region: the Northeast and Midwest prioritize a robust charging network, the South is driven more by expected cost savings, and overall national concerns focus on charging availability. These regional preferences combine with broader issues such as demand imbalances, infrastructure shortfalls, and political perceptions to shape the uneven pace of EV adoption across the country. 【doc_39】【doc_5】",doc_32;doc_39;doc_5,6.01,I don't know.,,,0,2.63
